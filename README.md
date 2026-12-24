@@ -11,9 +11,9 @@
 <p align="left">
 🎓 Estudiante de Ingenieria en Sistemas de Informacion
 
-💻 Desarrollador Java, aprendiendo todos los dias...
+💻 SysAdmin, aprendiendo todos los dias...
 
-📝 70% Analista de Sistemas. Coming soon 
+📝 Analista de Sistemas. 
 
 📫 Contacto: **santiagomolina179@gmail.com**
 <!--Intro end-->
